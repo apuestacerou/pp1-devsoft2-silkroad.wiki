@@ -299,6 +299,8 @@ Seguridad | Datos cifrados y autenticación robusta | ⭐⭐⭐⭐⭐
 Mantenibilidad | Cambios en sensores en < 20h/hombre | ⭐⭐⭐
 Portabilidad | Inclusión de nuevos países en < 40h/hombre | ⭐⭐⭐
 Auditabilidad | Registro inalterable de actividades | ⭐⭐⭐⭐
+
+
 Vistas de Arquitectura
 🔹 Vista de Contexto
 graph TD
@@ -337,6 +339,7 @@ graph TD
   N --> DB
   Sensores --> N
 
-</div></div><!--EndFragment-->
+
+</div></div><!--EndFragment--> 
 </body>
 </html>
