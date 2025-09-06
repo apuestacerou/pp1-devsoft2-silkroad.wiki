@@ -291,6 +291,7 @@
 <h2 data-start="5771" data-end="5820">6. Priorización de ASR (Escenarios de calidad)</h2>
 <div class="_tableContainer_1rjym_1"><div tabindex="-1" class="_tableWrapper_1rjym_13 group flex w-fit flex-col-reverse">
 ASR | Escenario de Calidad | Prioridad
+
 -- | -- | --
 Alta disponibilidad | La central debe estar disponible 7x24x365 con 99.95% uptime | ⭐⭐⭐⭐⭐
 Rendimiento | Procesar señal en < 2 segundos | ⭐⭐⭐⭐⭐
@@ -299,7 +300,8 @@ Seguridad | Datos cifrados y autenticación robusta | ⭐⭐⭐⭐⭐
 Mantenibilidad | Cambios en sensores en < 20h/hombre | ⭐⭐⭐
 Portabilidad | Inclusión de nuevos países en < 40h/hombre | ⭐⭐⭐
 Auditabilidad | Registro inalterable de actividades | ⭐⭐⭐⭐
-</ol>
+
+
 <h3 data-start="1250" data-end="1291">7. Vistas de Arquitectura</h3>
 
 
