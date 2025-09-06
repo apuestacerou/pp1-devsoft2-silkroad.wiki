@@ -299,9 +299,10 @@ Seguridad | Datos cifrados y autenticación robusta | ⭐⭐⭐⭐⭐
 Mantenibilidad | Cambios en sensores en < 20h/hombre | ⭐⭐⭐
 Portabilidad | Inclusión de nuevos países en < 40h/hombre | ⭐⭐⭐
 Auditabilidad | Registro inalterable de actividades | ⭐⭐⭐⭐
+</ol>
+<h3 data-start="1250" data-end="1291"> Vistas de Arquitectura</h3>
 
 
-Vistas de Arquitectura
 🔹 Vista de Contexto
 graph TD
   U[Usuario] -->|App Móvil / Web| S[Sistema Central ABC]
