@@ -300,7 +300,7 @@ Mantenibilidad | Cambios en sensores en < 20h/hombre | ⭐⭐⭐
 Portabilidad | Inclusión de nuevos países en < 40h/hombre | ⭐⭐⭐
 Auditabilidad | Registro inalterable de actividades | ⭐⭐⭐⭐
 </ol>
-<h3 data-start="1250" data-end="1291"> Vistas de Arquitectura</h3>
+<h3 data-start="1250" data-end="1291">7. Vistas de Arquitectura</h3>
 
 
 🔹 Vista de Contexto
